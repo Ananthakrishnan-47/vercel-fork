@@ -1,0 +1,14 @@
+{
+  _: [],
+  f: [
+    'C:\\Users\\Anupashyam\\Downloads\\GITHUB_OOPS_path_update\\exp-objects-classes-attributes-au\\experiment-descriptor.json'
+  ],
+  files: [
+    'C:\\Users\\Anupashyam\\Downloads\\GITHUB_OOPS_path_update\\exp-objects-classes-attributes-au\\experiment-descriptor.json'
+  ],
+  '$0': 'validate'
+}
+Json Error: There are additional experiment properties
+Json Error: must match "then" schema
+Failed while validating C:\Users\Anupashyam\Downloads\GITHUB_OOPS_path_update\exp-objects-classes-attributes-au\experiment-descriptor.json
+Error: Schema is Invalid
